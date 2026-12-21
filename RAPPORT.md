@@ -19,7 +19,13 @@ L’énoncé Classroom ne contient aucun fichier de départ. Le projet Maven d�
 
 ## Résultats
 
-La compilation, la réception de l’analyse et le statut du Quality Gate sont vérifiés séparément. Les résultats observés et les captures seront insérés après l’exécution.
+Le 21 décembre 2026, le build Jenkins **nº 1** a récupéré le commit `3c676b5`. La commande `mvn -B -ntp clean verify` a compilé la classe Java et produit `target/sonarqube-pipeline-1.0.0.jar`. Maven a indiqué qu’aucun test automatisé n’était présent.
+
+SonarScanner a transmis le rapport à **SonarQube Community Build 26.12.0.136340**. Le scanner a affiché `QUALITY GATE STATUS: PASSED` et Jenkins a conclu par `Finished: SUCCESS`.
+
+SonarQube a signalé une anomalie, la règle Java `S1862`, à la ligne 36 de `Catalogue.java`. La condition répétée rend le libellé « à relire » inaccessible. Une correction consisterait à définir une valeur distincte pour cette catégorie, puis à vérifier les deux cas. SonarQube n’a signalé aucun point sensible de sécurité (*Security Hotspot*) sur ce build. Ces résultats s’appliquent au code et au profil d’analyse utilisés.
+
+[Voir les captures d’exécution](README.md#exécution-du-pipeline).
 
 ## Références
 

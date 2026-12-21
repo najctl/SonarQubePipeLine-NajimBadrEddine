@@ -30,6 +30,18 @@ mvn -B -ntp clean verify
 
 ## Exécution du pipeline
 
-Les preuves d’exécution sont ajoutées après le lancement et la vérification du pipeline.
+Exécution Jenkins **nº 1**, le 21 décembre 2026, sur le commit `3c676b5`. Maven a compilé le projet et produit le JAR. SonarQube a validé le Quality Gate. Le build s’est terminé avec le statut `SUCCESS`.
+
+### Étapes Jenkins
+
+![Jenkins — étapes du build nº 1](captures/jenkins-pipeline.png)
+
+### Journal de l’analyse
+
+![Jenkins — résultat du Quality Gate et statut final](captures/jenkins-console.png)
+
+### Résultats SonarQube
+
+![SonarQube — tableau de bord du projet](captures/sonarqube-resultats.png)
 
 [Lire le rapport](RAPPORT.md)
