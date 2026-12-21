@@ -25,6 +25,8 @@ SonarScanner a transmis le rapport à **SonarQube Community Build 26.12.0.136340
 
 SonarQube a signalé une anomalie, la règle Java `S1862`, à la ligne 36 de `Catalogue.java`. La condition répétée rend le libellé « à relire » inaccessible. Une correction consisterait à définir une valeur distincte pour cette catégorie, puis à vérifier les deux cas. SonarQube n’a signalé aucun point sensible de sécurité (*Security Hotspot*) sur ce build. Ces résultats s’appliquent au code et au profil d’analyse utilisés.
 
+Le tableau de bord signale une limite de **Community Build**. Cette édition ne recherche pas les injections critiques, dont les injections SQL et les XSS. La protection contre ces deux risques a été examinée par lecture du code du catalogue.
+
 [Voir les captures d’exécution](README.md#exécution-du-pipeline).
 
 ## Références
